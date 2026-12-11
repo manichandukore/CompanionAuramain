@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', 'Source Sans 3', system-ui, -apple-system, sans-serif;
+    color: #0b1d2b;
+    background-color: #edf2f6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom subtle clinical scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+/* Material Symbols Outlined Icon Font sizing */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tabular numerals for dosage, BP, and clinical metrics */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Stitch Serene Clinical Trust Elevation & Map Styling */
+.shadow-sm {
+  box-shadow: 0 1px 3px rgba(38, 55, 70, 0.05), 0 2px 8px rgba(38, 55, 70, 0.02);
+}
+
+.body-part {
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  outline: none;
+}
+.body-part:hover, .body-part:focus-visible {
+  stroke: #0D9488 !important;
+  stroke-width: 2.2px !important;
+  filter: drop-shadow(0 2px 8px rgba(13, 148, 136, 0.25));
+}
+.body-part.selected {
+  stroke: #006269 !important;
+  stroke-width: 2.8px !important;
+  filter: drop-shadow(0 0 10px rgba(0, 98, 105, 0.35));
+}
+
+/* Subtle precision grid background for anatomical body map canvas */
+.body-map-grid {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(to right, #EEF2F7 1px, transparent 1px),
+    linear-gradient(to bottom, #EEF2F7 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+

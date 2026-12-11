@@ -1,0 +1,10 @@
+{
+  "name": "Senior Sathi",
+  "description": "AI-Powered Elderly Wellness Management Platform for medication schedules, daily check-ins, anatomical symptom tracking, and caregiver alerts.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
